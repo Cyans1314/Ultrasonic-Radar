@@ -1,7 +1,7 @@
 ; Ultrasonic Distance Measurement and Servo Control System
 ; Author: cyans
 ; Organization: Chang'an University
-; Date: February 2026
+; Date: January 1, 2026
 
 .386
 
